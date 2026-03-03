@@ -1,0 +1,7 @@
+FROM node:20-alpine
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci --legacy-peer-deps
+COPY . .
+EXPOSE 5173
+CMD ["sh", "-c", "LOCKFILE_HASH=$(sha256sum package-lock.json | awk '{print $1}'); STORED_HASH=$(cat node_modules/.lockfile-hash 2>/dev/null || true); if [ \"$LOCKFILE_HASH\" != \"$STORED_HASH\" ]; then echo \"Installing npm dependencies (lockfile changed)...\"; npm ci --legacy-peer-deps && echo \"$LOCKFILE_HASH\" > node_modules/.lockfile-hash; fi; npm run dev -- --host 0.0.0.0 --port 5173"]

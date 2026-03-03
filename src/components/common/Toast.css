@@ -1,0 +1,130 @@
+.toast-container {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    pointer-events: none;
+    /* Allow clicks to pass through container */
+}
+
+.toast {
+    pointer-events: auto;
+    /* Re-enable clicks on toasts */
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    min-width: 300px;
+    max-width: 400px;
+    padding: 16px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-left: 4px solid transparent;
+    animation: slideIn 0.3s ease forwards;
+    transition: all 0.3s ease;
+}
+
+.toast--success {
+    border-left-color: #10B981;
+}
+
+.toast--success .toast__icon {
+    color: #10B981;
+}
+
+.toast--error {
+    border-left-color: #EF4444;
+}
+
+.toast--error .toast__icon {
+    color: #EF4444;
+}
+
+.toast--warning {
+    border-left-color: #F59E0B;
+}
+
+.toast--warning .toast__icon {
+    color: #F59E0B;
+}
+
+.toast--info {
+    border-left-color: #3B82F6;
+}
+
+.toast--info .toast__icon {
+    color: #3B82F6;
+}
+
+.toast__content {
+    flex: 1;
+}
+
+.toast__message {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 500;
+    color: #1F2937;
+    line-height: 1.4;
+}
+
+.toast__close {
+    background: none;
+    border: none;
+    color: #9CA3AF;
+    cursor: pointer;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s;
+}
+
+.toast__close:hover {
+    color: #4B5563;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Mobile responsive */
+@media (max-width: 480px) {
+    .toast-container {
+        top: auto;
+        bottom: 20px;
+        right: 20px;
+        left: 20px;
+        align-items: center;
+    }
+
+    .toast {
+        width: 100%;
+        min-width: 0;
+        max-width: none;
+        animation: slideUp 0.3s ease forwards;
+    }
+
+    @keyframes slideUp {
+        from {
+            transform: translateY(100%);
+            opacity: 0;
+        }
+
+        to {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    }
+}

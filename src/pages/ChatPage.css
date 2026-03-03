@@ -1,0 +1,364 @@
+.customer-messages-page {
+    min-height: 70vh;
+    padding: 2.25rem 0;
+    background:
+        radial-gradient(1200px 500px at 15% -10%, rgba(79, 70, 229, 0.08), transparent 65%),
+        radial-gradient(900px 450px at 95% -20%, rgba(16, 185, 129, 0.08), transparent 60%),
+        #f8fafc;
+}
+
+.customer-messages-page__header {
+    margin-bottom: 1.5rem;
+}
+
+.customer-messages-page__header h1 {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.35rem;
+    font-size: 2rem;
+    color: #0f172a;
+}
+
+.customer-messages-page__header h1 svg {
+    color: var(--color-primary);
+}
+
+.customer-messages-page__header p {
+    margin: 0;
+    color: #475569;
+}
+
+.customer-messages {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 1rem;
+    min-height: 70vh;
+}
+
+.customer-messages__sidebar {
+    background: #ffffff;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.customer-messages__sidebar-title {
+    padding: 1rem 1rem 0.9rem;
+    font-size: 0.92rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+    border-bottom: 1px solid #e2e8f0;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.customer-messages__conversation-list {
+    overflow-y: auto;
+    max-height: calc(70vh - 56px);
+}
+
+.customer-messages__conversation-item {
+    width: 100%;
+    border: 0;
+    border-bottom: 1px solid #f1f5f9;
+    background: #ffffff;
+    padding: 0.85rem 0.9rem;
+    display: grid;
+    grid-template-columns: 40px 1fr auto;
+    gap: 0.75rem;
+    align-items: center;
+    text-align: left;
+}
+
+.customer-messages__conversation-item:hover {
+    background: #f8fafc;
+}
+
+.customer-messages__conversation-item.active {
+    background: #eef2ff;
+}
+
+.customer-messages__conversation-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #e2e8f0;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.customer-messages__conversation-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.customer-messages__conversation-main {
+    min-width: 0;
+}
+
+.customer-messages__conversation-head {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.customer-messages__conversation-head strong {
+    color: #0f172a;
+    font-size: 0.94rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.customer-messages__conversation-head span {
+    color: #64748b;
+    font-size: 0.75rem;
+    flex-shrink: 0;
+}
+
+.customer-messages__conversation-preview {
+    margin-top: 0.25rem;
+    color: #475569;
+    font-size: 0.83rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.customer-messages__unread-badge {
+    min-width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    padding: 0 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ef4444;
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 700;
+}
+
+.customer-messages__panel {
+    background: #ffffff;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.customer-messages__panel-header {
+    border-bottom: 1px solid #e2e8f0;
+    padding: 0.9rem 1rem;
+    background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+}
+
+.customer-messages__panel-user {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.customer-messages__panel-avatar {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #e2e8f0;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.customer-messages__panel-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.customer-messages__panel-user h3 {
+    margin: 0;
+    font-size: 1rem;
+    color: #0f172a;
+}
+
+.customer-messages__panel-user p {
+    margin: 0.1rem 0 0;
+    font-size: 0.8rem;
+    color: #64748b;
+}
+
+.customer-messages__messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1rem;
+    background:
+        radial-gradient(500px 180px at 0% 0%, rgba(79, 70, 229, 0.06), transparent 70%),
+        #f8fafc;
+}
+
+.customer-messages__message-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.customer-messages__message {
+    display: flex;
+}
+
+.customer-messages__message.mine {
+    justify-content: flex-end;
+}
+
+.customer-messages__message.theirs {
+    justify-content: flex-start;
+}
+
+.customer-messages__message-bubble {
+    max-width: min(78%, 640px);
+    border-radius: 14px;
+    padding: 0.65rem 0.75rem;
+    box-shadow: 0 3px 14px rgba(15, 23, 42, 0.08);
+}
+
+.customer-messages__message.mine .customer-messages__message-bubble {
+    background: linear-gradient(135deg, #4f46e5 0%, #4338ca 100%);
+    color: #ffffff;
+}
+
+.customer-messages__message.theirs .customer-messages__message-bubble {
+    background: #ffffff;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+}
+
+.customer-messages__message-content {
+    line-height: 1.45;
+    word-wrap: break-word;
+}
+
+.customer-messages__message-time {
+    margin-top: 0.3rem;
+    font-size: 0.72rem;
+    opacity: 0.8;
+}
+
+.customer-messages__message.theirs .customer-messages__message-time {
+    color: #64748b;
+}
+
+.customer-messages__composer {
+    border-top: 1px solid #e2e8f0;
+    padding: 0.8rem;
+    background: #ffffff;
+    display: flex;
+    gap: 0.6rem;
+}
+
+.customer-messages__composer input {
+    flex: 1;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 0.72rem 0.85rem;
+    font-size: 0.95rem;
+}
+
+.customer-messages__composer input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
+}
+
+.customer-messages__composer button {
+    border-radius: 10px;
+    padding: 0.72rem 0.95rem;
+    background: #4f46e5;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-weight: 600;
+}
+
+.customer-messages__composer button:hover:not(:disabled) {
+    background: #4338ca;
+}
+
+.customer-messages__composer button:disabled {
+    background: #a5b4fc;
+    cursor: not-allowed;
+}
+
+.customer-messages__empty,
+.customer-messages__empty-panel,
+.customer-messages__loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #64748b;
+    gap: 0.55rem;
+    padding: 2rem 1rem;
+}
+
+.customer-messages__empty-panel {
+    height: 100%;
+}
+
+.customer-messages__error {
+    margin: 0.75rem 1rem 0;
+    padding: 0.65rem 0.75rem;
+    border-radius: 10px;
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+    font-size: 0.9rem;
+}
+
+.customer-messages__spin {
+    animation: customer-messages-spin 0.8s linear infinite;
+}
+
+@keyframes customer-messages-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 1024px) {
+    .customer-messages {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .customer-messages__sidebar {
+        min-height: 240px;
+    }
+
+    .customer-messages__conversation-list {
+        max-height: 280px;
+    }
+
+    .customer-messages__panel {
+        min-height: 62vh;
+    }
+}

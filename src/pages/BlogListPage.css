@@ -1,0 +1,92 @@
+.blog-list-page {
+    padding: 3rem 0 5rem;
+    min-height: 100vh;
+    background: #f9fafb;
+}
+
+.blog-list-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.blog-list-header h1 {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.75rem;
+}
+
+.blog-list-header h1 svg { color: var(--color-primary); }
+
+.blog-list-header p {
+    color: #6b7280;
+    font-size: 1.1rem;
+}
+
+/* Responsive grid: 3 cols desktop, 2 tablet, 1 mobile */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.75rem;
+    margin-bottom: 2.5rem;
+}
+
+@media (max-width: 1024px) {
+    .blog-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+    .blog-grid { grid-template-columns: 1fr; }
+    .blog-list-header h1 { font-size: 1.8rem; }
+}
+
+.blog-empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 5rem 2rem;
+    color: #9ca3af;
+    gap: 1rem;
+}
+
+.blog-empty-state h3 { font-size: 1.4rem; color: #6b7280; }
+.blog-empty-state p { font-size: 1rem; }
+
+.blog-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.blog-pagination .btn-page {
+    padding: 0.5rem 1.25rem;
+    border: 2px solid #e5e7eb;
+    border-radius: var(--radius-md);
+    background: white;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-family: var(--font-family);
+    transition: all var(--transition-fast);
+}
+
+.blog-pagination .btn-page:hover:not(:disabled) {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+.blog-pagination .btn-page:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.blog-pagination .page-info { color: #6b7280; font-size: 0.95rem; }
+
+.blog-count {
+    text-align: center;
+    color: #9ca3af;
+    font-size: 0.88rem;
+    margin-top: 0.5rem;
+}

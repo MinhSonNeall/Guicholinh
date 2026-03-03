@@ -1,0 +1,72 @@
+.admin-blog-post-edit-page {
+    padding: 3rem 0;
+    min-height: 100vh;
+    background: #f1f5f9;
+}
+
+.loading-msg {
+    text-align: center;
+    padding: 4rem;
+    color: #6b7280;
+    font-size: 1rem;
+}
+
+/* Reuse form styles from add page - shared class names */
+.btn-back {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+    padding: 0;
+    font-size: 0.95rem;
+    transition: color var(--transition-fast);
+}
+
+.btn-back:hover { color: var(--color-primary); }
+
+/* Rich text editor container */
+.admin-blog-post-edit-page .editor-container {
+    min-height: 420px;
+    margin-bottom: 2rem;
+}
+
+.admin-blog-post-edit-page .editor-container .ql-toolbar {
+    border-radius: var(--radius-md) var(--radius-md) 0 0;
+    border-color: #e5e7eb;
+    background: #f9fafb;
+}
+
+.admin-blog-post-edit-page .editor-container .ql-container {
+    border-radius: 0 0 var(--radius-md) var(--radius-md);
+    border-color: #e5e7eb;
+    font-size: 1rem;
+    font-family: var(--font-family);
+}
+
+/* Ensure images inside editor are block-level and properly sized */
+.admin-blog-post-edit-page .editor-container .ql-editor img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 1rem auto;
+    border-radius: var(--radius-md);
+}
+
+.admin-blog-post-edit-page .editor-container .ql-editor p {
+    margin-bottom: 0.75rem;
+}
+
+/* Quill video embeds in editor */
+.admin-blog-post-edit-page .editor-container .ql-editor .ql-video,
+.admin-blog-post-edit-page .editor-container .ql-editor iframe {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    margin: 1rem 0;
+    border-radius: var(--radius-md);
+}

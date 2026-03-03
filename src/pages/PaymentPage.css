@@ -1,0 +1,244 @@
+.payment-page {
+    padding: 4rem 0;
+    background-color: #f1f5f9;
+    min-height: calc(100vh - 80px);
+}
+
+.container--narrow {
+    max-width: 800px;
+}
+
+.payment-card {
+    background: white;
+    border-radius: var(--radius-2xl);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.payment-header {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+    padding: 2.5rem;
+    text-align: center;
+    color: white;
+}
+
+.status-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: rgba(245, 158, 11, 0.2);
+    color: #fbbf24;
+    border-radius: var(--radius-full);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.payment-header h1 {
+    font-size: 1.75rem;
+    font-weight: 800;
+    margin-bottom: 0.75rem;
+}
+
+.timer {
+    font-size: 1.1rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.timer strong {
+    color: white;
+    font-family: monospace;
+    font-size: 1.25rem;
+}
+
+.payment-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 3rem;
+}
+
+/* QR Section */
+.qr-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding-right: 2rem;
+    border-right: 1px solid #f1f5f9;
+}
+
+.qr-container {
+    position: relative;
+    padding: 1rem;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.qr-image {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+    display: block;
+}
+
+.qr-instructions {
+    text-align: center;
+}
+
+.qr-instructions p {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 1rem;
+}
+
+.bank-logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.bank-logos img {
+    height: 18px;
+    opacity: 0.7;
+}
+
+.bank-logos span {
+    font-size: 0.8rem;
+    color: #94a3b8;
+}
+
+/* Info Section */
+.info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.info-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 0.5rem;
+}
+
+.info-value {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 1.25rem;
+    background: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    color: #1e293b;
+    font-size: 1.25rem;
+}
+
+.info-value--amount {
+    color: var(--color-primary);
+}
+
+.info-value button {
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    cursor: pointer;
+    padding: 0.25rem;
+    transition: color 0.2s;
+}
+
+.info-value button:hover {
+    color: var(--color-primary);
+}
+
+.warning {
+    font-size: 0.85rem;
+    color: #ef4444;
+    margin-top: 0.5rem;
+    font-weight: 600;
+}
+
+.actions {
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.btn-confirm {
+    padding: 1rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.secondary-actions {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn-text {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: transparent;
+    border: none;
+    color: #64748b;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.btn-text:hover {
+    color: var(--color-primary);
+}
+
+/* Footer */
+.payment-footer {
+    margin-top: 2rem;
+    text-align: center;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.link-btn {
+    background: transparent;
+    border: none;
+    color: var(--color-primary);
+    font-weight: 600;
+    font-size: 0.9rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.link-btn:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .payment-body {
+        grid-template-columns: 1fr;
+    }
+
+    .qr-section {
+        padding-right: 0;
+        border-right: none;
+        border-bottom: 1px solid #f1f5f9;
+        padding-bottom: 2.5rem;
+    }
+}

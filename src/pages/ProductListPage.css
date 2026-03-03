@@ -1,0 +1,36 @@
+.product-list-page {
+    min-height: 60vh;
+}
+
+.product-list-page__header {
+    margin-bottom: var(--spacing-2xl);
+    text-align: center;
+}
+
+.product-list-page__title {
+    font-size: var(--font-size-3xl);
+    margin-bottom: var(--spacing-sm);
+    color: var(--color-text);
+}
+
+.product-list-page__description {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.product-list-page__count {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-light);
+    font-weight: var(--font-weight-medium);
+}
+
+@media (max-width: 768px) {
+    .product-list-page__header {
+        margin-bottom: var(--spacing-xl);
+    }
+
+    .product-list-page__title {
+        font-size: var(--font-size-2xl);
+    }
+}
