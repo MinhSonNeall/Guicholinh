@@ -1,0 +1,6 @@
+@ShopAccBe_HostAddress = http://localhost:5222
+
+GET {{ShopAccBe_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

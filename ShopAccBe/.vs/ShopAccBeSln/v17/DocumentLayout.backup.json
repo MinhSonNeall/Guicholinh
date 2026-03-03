@@ -1,0 +1,458 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\shopaccbe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|solutionrelative:shopaccbe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\shopaccbe\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|solutionrelative:shopaccbe\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\shopaccbe\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|solutionrelative:shopaccbe\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\shopacccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\shopacccontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\shopacccontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\shopacccontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\shopaccbe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|solutionrelative:shopaccbe\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\seed\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\seed\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\core\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|solutionrelative:core\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\core\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|solutionrelative:core\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\core\\entities\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|solutionrelative:core\\entities\\chatmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\shopaccbe\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|solutionrelative:shopaccbe\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\services\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|solutionrelative:core\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\shopaccbe\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|solutionrelative:shopaccbe\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\shopaccbe\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|solutionrelative:shopaccbe\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\core\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|solutionrelative:core\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\services\\cartitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\cartitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\services\\productfeedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\productfeedbackservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\infrastructure\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5872AEB3-BAA3-FE31-B0EB-0FB6DBEDCF83}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\shopaccbe\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|solutionrelative:shopaccbe\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\shopaccbe\\controllers\\productimagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{219B0C11-D82C-4D0C-B3BF-33778BE3C944}|ShopAccBe\\ShopAccBe.csproj|solutionrelative:shopaccbe\\controllers\\productimagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|e:\\gui cho thang linh\\shopaccforcodex\\back-end\\shopaccbe\\core\\interfaces\\iservices\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5ED06CAD-956C-C94D-BC0C-E89E30A887C2}|Core\\Core.csproj|solutionrelative:core\\interfaces\\iservices\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 270,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShopAccContext.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\ShopAccContext.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\ShopAccContext.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\ShopAccContext.cs",
+              "RelativeToolTip": "Infrastructure\\ShopAccContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:02:13.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ShopAccBe\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ShopAccBe\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-03T18:51:28.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "ShopAccBe\\appsettings.Development.json",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\appsettings.Development.json",
+              "RelativeToolTip": "ShopAccBe\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T03:10:29.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\appsettings.json",
+              "RelativeDocumentMoniker": "ShopAccBe\\appsettings.json",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\appsettings.json",
+              "RelativeToolTip": "ShopAccBe\\appsettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAYwAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-02T03:09:37.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ShopAccContextFactory.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\ShopAccContextFactory.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\ShopAccContextFactory.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\ShopAccContextFactory.cs",
+              "RelativeToolTip": "Infrastructure\\ShopAccContextFactory.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T13:06:11.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Program.cs",
+              "RelativeDocumentMoniker": "ShopAccBe\\Program.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Program.cs*",
+              "RelativeToolTip": "ShopAccBe\\Program.cs*",
+              "ViewState": "AgIAALoAAAAAAAAAAAAAAPIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.396Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\Product.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\Entities\\Product.cs",
+              "RelativeToolTip": "Core\\Entities\\Product.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAswAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-02T03:27:43.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\AppSettings.cs",
+              "RelativeDocumentMoniker": "Core\\AppSettings.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\AppSettings.cs",
+              "RelativeToolTip": "Core\\AppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T18:31:30.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Seed\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Seed\\DbSeeder.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Seed\\DbSeeder.cs",
+              "RelativeToolTip": "Infrastructure\\Seed\\DbSeeder.cs",
+              "ViewState": "AgIAANQAAAAAAAAAAAAgwAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T18:45:17.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-03T19:11:00.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ChatMessage.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\Entities\\ChatMessage.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\ChatMessage.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\Entities\\ChatMessage.cs",
+              "RelativeToolTip": "Core\\Entities\\ChatMessage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T03:53:58.311Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\UserService.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\UserService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\UserService.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:21:43.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\EmailSender.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\EmailSender.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\EmailSender.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\EmailSender.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:05:38.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "ShopAccBe\\Controllers\\OrderController.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "ShopAccBe\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAqwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\AuthService.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\AuthService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\AuthService.cs",
+              "ViewState": "AgIAAIoBAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ShopAccBe\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ShopAccBe\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAswFoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "User.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\User.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\Entities\\User.cs",
+              "RelativeToolTip": "Core\\Entities\\User.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-22T09:00:27.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ShopAccBe\\Controllers\\CartController.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ShopAccBe\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAowGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Role.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "Core\\Entities\\Role.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\Entities\\Role.cs",
+              "RelativeToolTip": "Core\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductFeedbackService.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\ProductFeedbackService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\ProductFeedbackService.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\ProductFeedbackService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\ProductFeedbackService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartItemService.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\CartItemService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\CartItemService.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\CartItemService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\CartItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\CartService.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\CartService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ProductImageController.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Controllers\\ProductImageController.cs",
+              "RelativeDocumentMoniker": "ShopAccBe\\Controllers\\ProductImageController.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Controllers\\ProductImageController.cs",
+              "RelativeToolTip": "ShopAccBe\\Controllers\\ProductImageController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ShopAccBe\\Controllers\\ProductController.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\ShopAccBe\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ShopAccBe\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Services\\ProductService.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Infrastructure\\Services\\ProductService.cs",
+              "RelativeToolTip": "Infrastructure\\Services\\ProductService.cs",
+              "ViewState": "AgIAAPcAAAAAAAAAAAAqwBoBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\Interfaces\\IServices\\IProductService.cs",
+              "RelativeDocumentMoniker": "Core\\Interfaces\\IServices\\IProductService.cs",
+              "ToolTip": "E:\\Gui cho thang linh\\ShopAccForCODEX\\back-end\\ShopAccBe\\Core\\Interfaces\\IServices\\IProductService.cs",
+              "RelativeToolTip": "Core\\Interfaces\\IServices\\IProductService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAIBQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T11:00:56.513Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

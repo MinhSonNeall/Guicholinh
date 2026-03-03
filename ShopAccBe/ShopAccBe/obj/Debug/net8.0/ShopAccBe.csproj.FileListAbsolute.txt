@@ -1,0 +1,1144 @@
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/appsettings.Development.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/appsettings.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.staticwebassets.endpoints.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.exe
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.deps.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.runtimeconfig.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.pdb
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Azure.Core.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Azure.Identity.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Humanizer.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Build.Locator.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Json.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Diagnostics.Abstractions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Physical.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileSystemGlobbing.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Hosting.Abstractions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.ObjectPool.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.OpenApi.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Mono.TextTemplating.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Newtonsoft.Json.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.ClientModel.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.CodeDom.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Convention.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Hosting.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Runtime.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.TypedParts.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Drawing.Common.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Formats.Asn1.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.IO.Pipelines.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Memory.Data.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Net.WebSockets.WebSocketProtocol.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Runtime.Caching.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Security.Permissions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Text.Json.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Windows.Extensions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Core.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Infrastructure.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Core.pdb
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Infrastructure.pdb
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.AssemblyReference.cache
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rpswa.dswa.cache.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.GeneratedMSBuildEditorConfig.editorconfig
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.AssemblyInfoInputs.cache
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.AssemblyInfo.cs
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.CoreCompileInputs.cache
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.MvcApplicationPartsAssemblyInfo.cs
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.MvcApplicationPartsAssemblyInfo.cache
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rjimswa.dswa.cache.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/scopedcss/bundle/ShopAccBe.styles.css
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.json.cache
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.development.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.upToDateCheck.txt
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.Up2Date
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/refint/ShopAccBe.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.pdb
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.genruntimeconfig.cache
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ref/ShopAccBe.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/BCrypt.Net-Core.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:/Shopaccproject/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.sourcelink.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/refint/ShopAccBe.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.pdb
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/NuGet.Config
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/appsettings.Development.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/appsettings.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.staticwebassets.endpoints.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.exe
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.deps.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.runtimeconfig.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.pdb
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Azure.Core.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Azure.Identity.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/BCrypt.Net-Core.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.Auth.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.Core.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Humanizer.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Build.Locator.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Json.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Physical.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileSystemGlobbing.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.ObjectPool.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.OpenApi.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Mono.TextTemplating.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Newtonsoft.Json.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.ClientModel.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.CodeDom.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Convention.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Hosting.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Runtime.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.TypedParts.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Drawing.Common.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Formats.Asn1.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.IO.Pipelines.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Management.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Memory.Data.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Runtime.Caching.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Security.Permissions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Text.Json.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Windows.Extensions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net7.0/System.Management.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Core.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Infrastructure.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Core.pdb
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Infrastructure.pdb
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.AssemblyReference.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rpswa.dswa.cache.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.AssemblyInfoInputs.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.AssemblyInfo.cs
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.CoreCompileInputs.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.MvcApplicationPartsAssemblyInfo.cs
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.MvcApplicationPartsAssemblyInfo.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.sourcelink.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rjimswa.dswa.cache.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/scopedcss/bundle/ShopAccBe.styles.css
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.json.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.development.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.Up2Date
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/refint/ShopAccBe.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.pdb
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.genruntimeconfig.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ref/ShopAccBe.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/NuGet.Config
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/appsettings.Development.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/appsettings.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.deps.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.runtimeconfig.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.pdb
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Azure.Core.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Azure.Identity.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/BCrypt.Net-Core.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.Auth.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.Core.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Humanizer.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Build.Locator.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Json.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Physical.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileSystemGlobbing.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.ObjectPool.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Mono.TextTemplating.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Newtonsoft.Json.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.ClientModel.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.CodeDom.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Convention.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Hosting.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Runtime.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Drawing.Common.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Formats.Asn1.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.IO.Pipelines.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Management.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Memory.Data.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Runtime.Caching.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Security.Permissions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Text.Json.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Windows.Extensions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net7.0/System.Management.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Core.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Infrastructure.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Core.pdb
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Infrastructure.pdb
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.AssemblyReference.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.AssemblyInfoInputs.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.AssemblyInfo.cs
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.CoreCompileInputs.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.MvcApplicationPartsAssemblyInfo.cs
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.MvcApplicationPartsAssemblyInfo.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.sourcelink.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.development.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets/msbuild.ShopAccBe.Microsoft.AspNetCore.StaticWebAssets.props
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets/msbuild.build.ShopAccBe.props
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.ShopAccBe.props
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.ShopAccBe.props
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.pack.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/scopedcss/bundle/ShopAccBe.styles.css
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.CopyComplete
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.genruntimeconfig.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ref/ShopAccBe.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/NuGet.Config
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/appsettings.Development.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/appsettings.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.staticwebassets.endpoints.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.exe
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.deps.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.runtimeconfig.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.pdb
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Azure.Core.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Azure.Identity.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/BCrypt.Net-Core.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.Auth.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.Core.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Humanizer.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Build.Locator.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Json.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Physical.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileSystemGlobbing.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.ObjectPool.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.OpenApi.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Mono.TextTemplating.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Newtonsoft.Json.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.ClientModel.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.CodeDom.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Convention.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Hosting.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Runtime.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.TypedParts.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Drawing.Common.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Formats.Asn1.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.IO.Pipelines.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Management.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Memory.Data.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Runtime.Caching.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Security.Permissions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Text.Json.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Windows.Extensions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net7.0/System.Management.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Core.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Infrastructure.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Core.pdb
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Infrastructure.pdb
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.AssemblyReference.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rpswa.dswa.cache.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.GeneratedMSBuildEditorConfig.editorconfig
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.AssemblyInfoInputs.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.AssemblyInfo.cs
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.CoreCompileInputs.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.MvcApplicationPartsAssemblyInfo.cs
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.MvcApplicationPartsAssemblyInfo.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rjimswa.dswa.cache.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rjsmrazor.dswa.cache.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/rjsmcshtml.dswa.cache.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/scopedcss/bundle/ShopAccBe.styles.css
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.json.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.development.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.endpoints.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.Up2Date
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/refint/ShopAccBe.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.pdb
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.genruntimeconfig.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ref/ShopAccBe.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/refint/ShopAccBe.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.pdb
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/NuGet.Config
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/appsettings.json
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/appsettings.Development.json
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.deps.json
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.runtimeconfig.json
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ShopAccBe.pdb
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Azure.Core.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Azure.Identity.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/BCrypt.Net-Core.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.Auth.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Google.Apis.Core.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Humanizer.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Bcl.AsyncInterfaces.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Build.Locator.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Data.SqlClient.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Design.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.InMemory.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Json.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.DependencyModel.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileProviders.Physical.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.FileSystemGlobbing.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.ObjectPool.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Identity.Client.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Identity.Client.Extensions.Msal.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Abstractions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Logging.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.IdentityModel.Tokens.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.OpenApi.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.SqlServer.Server.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Microsoft.Win32.SystemEvents.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Mono.TextTemplating.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Newtonsoft.Json.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.ClientModel.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.CodeDom.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.AttributedModel.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Convention.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Hosting.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.Runtime.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Composition.TypedParts.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Configuration.ConfigurationManager.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Diagnostics.DiagnosticSource.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Drawing.Common.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Formats.Asn1.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.IdentityModel.Tokens.Jwt.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.IO.Pipelines.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Management.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Memory.Data.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Runtime.Caching.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Security.Cryptography.ProtectedData.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Security.Permissions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Text.Encodings.Web.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Text.Json.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/System.Windows.Extensions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net7.0/System.Management.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Core.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Infrastructure.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Core.pdb
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/bin/Debug/net8.0/Infrastructure.pdb
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.AssemblyReference.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.AssemblyInfoInputs.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.AssemblyInfo.cs
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.CoreCompileInputs.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.MvcApplicationPartsAssemblyInfo.cs
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.MvcApplicationPartsAssemblyInfo.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.build.json
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.development.json
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets/msbuild.ShopAccBe.Microsoft.AspNetCore.StaticWebAssets.props
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets/msbuild.build.ShopAccBe.props
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.ShopAccBe.props
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.ShopAccBe.props
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.pack.json
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/scopedcss/bundle/ShopAccBe.styles.css
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.csproj.CopyComplete
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ShopAccBe.genruntimeconfig.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/ref/ShopAccBe.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/ShopAccBe/obj/Debug/net8.0/staticwebassets.upToDateCheck.txt
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\NuGet.Config
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\appsettings.Development.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ShopAccBe.staticwebassets.endpoints.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\appsettings.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ShopAccBe.exe
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ShopAccBe.deps.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ShopAccBe.runtimeconfig.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ShopAccBe.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ShopAccBe.pdb
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Azure.Core.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Azure.Identity.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\BCrypt.Net-Core.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Google.Apis.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Google.Apis.Auth.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Google.Apis.Core.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Humanizer.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Build.Locator.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.Configuration.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.Configuration.Json.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.FileProviders.Physical.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.FileSystemGlobbing.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.ObjectPool.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Extensions.Primitives.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Newtonsoft.Json.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.ClientModel.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.CodeDom.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Diagnostics.DiagnosticSource.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Formats.Asn1.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.IO.Pipelines.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Management.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Text.Encodings.Web.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Text.Json.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Management.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Core.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Infrastructure.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Core.pdb
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\bin\Debug\net8.0\Infrastructure.pdb
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.csproj.AssemblyReference.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\rpswa.dswa.cache.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.GeneratedMSBuildEditorConfig.editorconfig
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.AssemblyInfoInputs.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.AssemblyInfo.cs
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.csproj.CoreCompileInputs.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.MvcApplicationPartsAssemblyInfo.cs
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.MvcApplicationPartsAssemblyInfo.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\rjimswa.dswa.cache.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\scopedcss\bundle\ShopAccBe.styles.css
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\staticwebassets.build.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\staticwebassets.build.json.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\staticwebassets.development.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.csproj.Up2Date
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\refint\ShopAccBe.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.pdb
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ShopAccBe.genruntimeconfig.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\ShopAccBe\obj\Debug\net8.0\ref\ShopAccBe.dll

@@ -1,0 +1,84 @@
+﻿using Core.Entities;
+using Core.Interfaces.IServices;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.SignalR;
+using System.Security.Claims;
+using System.Threading.Tasks;
+
+namespace ShopAccBe.Hubs
+{
+    [Authorize]
+    public class ChatHub : Hub
+    {
+        private readonly ChatService _chatService;
+
+        public ChatHub(ChatService chatService)
+        {
+            _chatService = chatService;
+        }
+
+        public async Task JoinConversation(int otherUserId)
+        {
+            var userId = Context.User?.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            if (!int.TryParse(userId, out var uid)) return;
+
+            var conv = await _chatService.GetOrCreateConversationAsync(uid, otherUserId);
+            var groupName = $"conversation-{conv.Id}";
+            await Groups.AddToGroupAsync(Context.ConnectionId, groupName);
+        }
+
+        public async Task LeaveConversation(int conversationId)
+        {
+            var groupName = $"conversation-{conversationId}";
+            await Groups.RemoveFromGroupAsync(Context.ConnectionId, groupName);
+        }
+
+        public async Task SendMessageToConversation(int conversationId, string text)
+        {
+            var userId = Context.User?.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            if (!int.TryParse(userId, out var uid)) return;
+
+            var message = new ChatMessage
+            {
+                ChatConversationId = conversationId,
+                FromUserId = uid,
+                ToUserId = 0, // not used for conversation
+                Content = text,
+                SentAt = System.DateTime.UtcNow
+            };
+
+            await _chatService.AddMessageAsync(message);
+
+            var groupName = $"conversation-{conversationId}";
+            await Clients.Group(groupName).SendAsync("ReceiveMessage", new
+            {
+                conversationId,
+                fromUserId = uid,
+                text,
+                sentAt = message.SentAt
+            });
+        }
+
+        public override async Task OnConnectedAsync()
+        {
+            var userId = Context.User?.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            if (!string.IsNullOrEmpty(userId))
+            {
+                await Groups.AddToGroupAsync(Context.ConnectionId, $"user-{userId}");
+            }
+
+            await base.OnConnectedAsync();
+        }
+
+        public override async Task OnDisconnectedAsync(System.Exception? exception)
+        {
+            var userId = Context.User?.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            if (!string.IsNullOrEmpty(userId))
+            {
+                await Groups.RemoveFromGroupAsync(Context.ConnectionId, $"user-{userId}");
+            }
+
+            await base.OnDisconnectedAsync(exception);
+        }
+    }
+}

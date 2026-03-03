@@ -1,0 +1,181 @@
+﻿using Core.DTOs.Order;
+using Core.Entities;
+using Core.Interfaces.IRepositories;
+using Core.Interfaces.IServices;
+using Microsoft.EntityFrameworkCore;
+using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace Infrastructure.Services
+{
+    public class OderService : IOderService
+    {
+        private readonly IOderRepository _orderRepository;
+        private readonly IOderItemService _orderItemService;
+        private readonly IProductRepository _productRepository;
+        private readonly IUserRepository _userRepository;
+        private readonly ShopAccContext _context;
+
+        public OderService(
+            IOderRepository orderRepository,
+            IOderItemService orderItemService,
+            IProductRepository productRepository,
+            IUserRepository userRepository,
+            ShopAccContext context)
+        {
+            _orderRepository = orderRepository;
+            _orderItemService = orderItemService;
+            _productRepository = productRepository;
+            _userRepository = userRepository;
+            _context = context;
+        }
+
+        private OderDto MapToDto(Order order, List<OrderItem> items)
+        {
+            return new OderDto
+            {
+                Id = order.Id,
+                UserId = order.UserId,
+                TotalAmount = order.TotalAmount,
+                Note = order.Note,
+                Status = order.Status,
+                OrderDate = order.OrderDate,
+                CreatedAt = order.CreatedAt,
+                Items = items.Select(i => new OderItemDto
+                {
+                    Id = i.Id,
+                    ProductId = i.ProductId,
+                    ProductName = i.Product?.Name ?? string.Empty,
+                    UnitPrice = i.UnitPrice,
+                    Quantity = i.Quantity,
+                    TotalPrice = i.UnitPrice * i.Quantity
+                }).ToList()
+            };
+        }
+
+        public async Task<OderDto?> GetByIdAsync(int id)
+        {
+            var order = await _orderRepository.GetByIdAsync(id);
+            if (order == null) return null;
+            var items = await _orderItemService.GetOrderItemsByOrderIdAsync(order.Id);
+            return MapToDto(order, items);
+        }
+
+        public async Task<List<OderDto>> GetOrdersByUserIdAsync(int userId)
+        {
+            var orders = await _orderRepository.GetOrdersByUserIdAsync(userId);
+            var result = new List<OderDto>();
+            foreach (var order in orders)
+            {
+                var items = await _orderItemService.GetOrderItemsByOrderIdAsync(order.Id);
+                result.Add(MapToDto(order, items));
+            }
+            return result;
+        }
+
+        public async Task<List<OderDto>> GetAllAsync()
+        {
+            var orders = await _orderRepository.GetAllAsync();
+            var result = new List<OderDto>();
+            foreach (var order in orders)
+            {
+                var items = await _orderItemService.GetOrderItemsByOrderIdAsync(order.Id);
+                result.Add(MapToDto(order, items));
+            }
+            return result;
+        }
+
+        public async Task<OderDto> CreateOrderAsync(CreateOrderDto dto)
+        {
+            if (dto == null)
+                throw new ArgumentNullException(nameof(dto));
+
+            if (dto.Items == null || dto.Items.Count == 0)
+                throw new ArgumentException("Order must contain at least one item", nameof(dto));
+
+            await using var transaction = await _context.Database.BeginTransactionAsync(IsolationLevel.Serializable);
+            try
+            {
+                var user = await _userRepository.GetByIdAsync(dto.UserId);
+                if (user == null) throw new Exception("User not found");
+
+                var order = new Order
+                {
+                    UserId = dto.UserId,
+                    OrderDate = DateTime.UtcNow,
+                    CreatedAt = DateTime.UtcNow,
+                    Status = Core.Enums.OrderStatus.Pending
+                };
+
+                decimal total = 0M;
+                var orderItems = new List<OrderItem>();
+
+                foreach (var item in dto.Items)
+                {
+                    var product = await _context.Products.FirstOrDefaultAsync(p => p.Id == item.ProductId);
+                    if (product == null)
+                        throw new Exception($"Product with id {item.ProductId} not found");
+
+                    if (product.StockQuantity < item.Quantity)
+                        throw new Exception($"Not enough stock for product {product.Name}");
+
+                    product.StockQuantity -= item.Quantity;
+
+                    var orderItem = new OrderItem
+                    {
+                        ProductId = item.ProductId,
+                        Quantity = item.Quantity,
+                        UnitPrice = product.Price
+                    };
+
+                    total += orderItem.UnitPrice * orderItem.Quantity;
+                    orderItems.Add(orderItem);
+                }
+
+                order.TotalAmount = total;
+
+                await _context.Orders.AddAsync(order);
+                await _context.SaveChangesAsync();
+
+                foreach (var oi in orderItems)
+                {
+                    oi.OrderId = order.Id;
+                }
+
+                await _context.OrderItems.AddRangeAsync(orderItems);
+                await _context.SaveChangesAsync();
+
+                await transaction.CommitAsync();
+
+                var savedItems = await _context.OrderItems
+                    .Where(oi => oi.OrderId == order.Id)
+                    .Include(oi => oi.Product)
+                    .ToListAsync();
+
+                return MapToDto(order, savedItems);
+            }
+            catch
+            {
+                await transaction.RollbackAsync();
+                throw;
+            }
+        }
+
+        public async Task UpdateAsync(OderDto dto)
+        {
+            var order = await _orderRepository.GetByIdAsync(dto.Id) ?? throw new KeyNotFoundException("Order not found");
+            order.Note = dto.Note;
+            order.Status = dto.Status;
+            order.TotalAmount = dto.TotalAmount;
+            await _orderRepository.UpdateAsync(order);
+        }
+
+        public async Task DeleteAsync(int id)
+        {
+            await _orderRepository.DeleteAsync(id);
+        }
+    }
+}

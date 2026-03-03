@@ -1,0 +1,75 @@
+E:/Shopaccproject/ShopAccBe/Core/bin/Debug/net8.0/Core.deps.json
+E:/Shopaccproject/ShopAccBe/Core/bin/Debug/net8.0/Core.dll
+E:/Shopaccproject/ShopAccBe/Core/bin/Debug/net8.0/Core.pdb
+E:/Shopaccproject/ShopAccBe/Core/obj/Debug/net8.0/Core.GeneratedMSBuildEditorConfig.editorconfig
+E:/Shopaccproject/ShopAccBe/Core/obj/Debug/net8.0/Core.AssemblyInfoInputs.cache
+E:/Shopaccproject/ShopAccBe/Core/obj/Debug/net8.0/Core.AssemblyInfo.cs
+E:/Shopaccproject/ShopAccBe/Core/obj/Debug/net8.0/Core.csproj.CoreCompileInputs.cache
+E:/Shopaccproject/ShopAccBe/Core/obj/Debug/net8.0/Core.dll
+E:/Shopaccproject/ShopAccBe/Core/obj/Debug/net8.0/refint/Core.dll
+E:/Shopaccproject/ShopAccBe/Core/obj/Debug/net8.0/Core.pdb
+E:/Shopaccproject/ShopAccBe/Core/obj/Debug/net8.0/ref/Core.dll
+E:/Shopaccproject/ShopAccBe/Core/obj/Debug/net8.0/Core.sourcelink.json
+E:/Shopaccproject/ShopAccBe/Core/obj/Debug/net8.0/Core.csproj.AssemblyReference.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.deps.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.pdb
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.csproj.AssemblyReference.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.AssemblyInfoInputs.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.AssemblyInfo.cs
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.csproj.CoreCompileInputs.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.sourcelink.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/refint/Core.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.pdb
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/ref/Core.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.deps.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.pdb
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.csproj.AssemblyReference.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.AssemblyInfoInputs.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.AssemblyInfo.cs
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.csproj.CoreCompileInputs.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.sourcelink.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/refint/Core.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.pdb
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/ref/Core.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.deps.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.pdb
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.csproj.AssemblyReference.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.GeneratedMSBuildEditorConfig.editorconfig
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.AssemblyInfoInputs.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.AssemblyInfo.cs
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.csproj.CoreCompileInputs.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/refint/Core.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.pdb
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/ref/Core.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.deps.json
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/bin/Debug/net8.0/Core.pdb
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.csproj.AssemblyReference.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.AssemblyInfoInputs.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.AssemblyInfo.cs
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.csproj.CoreCompileInputs.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/refint/Core.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/Core.pdb
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Core/obj/Debug/net8.0/ref/Core.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\bin\Debug\net8.0\Core.deps.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\bin\Debug\net8.0\Core.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\bin\Debug\net8.0\Core.pdb
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\obj\Debug\net8.0\Core.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\obj\Debug\net8.0\refint\Core.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\obj\Debug\net8.0\Core.pdb
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Core\obj\Debug\net8.0\ref\Core.dll

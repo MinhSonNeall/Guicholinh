@@ -1,0 +1,25 @@
+﻿using Core.Interfaces.IServices;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using System;
+using System.Threading.Tasks;
+using System.Security.Claims;
+
+namespace ShopAccBe.Controllers
+{
+    [ApiController]
+    [Route("api/[controller]")]
+    [Authorize]
+    public class CartController : ControllerBase
+    {
+        private readonly ICartService _cartService;
+        private readonly ICartItemService _cartItemService;
+
+        public CartController(ICartService cartService, ICartItemService cartItemService)
+        {
+            _cartService = cartService;
+            _cartItemService = cartItemService;
+        }
+
+        // Admin-only: get any user's cart
+        [Authorize

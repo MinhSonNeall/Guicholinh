@@ -1,0 +1,100 @@
+﻿using Core.DTOs.Order;
+using Core.Entities;
+using Core.Interfaces.IRepositories;
+using Core.Interfaces.IServices;
+using Microsoft.EntityFrameworkCore;
+using System;
+using System.Collections.Generic;
+using System.Data;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace Infrastructure.Services
+{
+    public class OderService : IOderService
+    {
+        private readonly IOderRepository _orderRepository;
+        private readonly IOderItemService _orderItemService;
+        private readonly IProductRepository _productRepository;
+        private readonly IUserRepository _userRepository;
+        private readonly ShopAccContext _context;
+
+        public OderService(
+            IOderRepository orderRepository,
+            IOderItemService orderItemService,
+            IProductRepository productRepository,
+            IUserRepository userRepository,
+            ShopAccContext context)
+        {
+            _orderRepository = orderRepository;
+            _orderItemService = orderItemService; // assign for DI compatibility
+            _productRepository = productRepository;
+            _userRepository = userRepository;
+            _context = context;
+        }
+
+        private OderDto MapToDto(Order order)
+        {
+            var items = order.OrderItems?.ToList() ?? new List<OrderItem>();
+            return new OderDto
+            {
+                Id = order.Id,
+                UserId = order.UserId,
+                TotalAmount = order.TotalAmount,
+                Note = order.Note,
+                Status = order.Status,
+                OrderDate = order.OrderDate,
+                CreatedAt = order.CreatedAt,
+                Items = items.Select(i => new OderItemDto
+                {
+                    Id = i.Id,
+                    ProductId = i.ProductId,
+                    ProductName = i.Product?.Name ?? string.Empty,
+                    UnitPrice = i.UnitPrice,
+                    Quantity = i.Quantity,
+                    TotalPrice = i.UnitPrice * i.Quantity
+                }).ToList()
+            };
+        }
+
+        public async Task<OderDto?> GetByIdAsync(int id)
+        {
+            var order = await _context.Orders
+                .Include(o => o.OrderItems)
+                    .ThenInclude(oi => oi.Product)
+                .FirstOrDefaultAsync(o => o.Id == id);
+
+            if (order == null) return null;
+            return MapToDto(order);
+        }
+
+        public async Task<List<OderDto>> GetOrdersByUserIdAsync(int userId)
+        {
+            var orders = await _context.Orders
+                .Where(o => o.UserId == userId)
+                .Include(o => o.OrderItems)
+                    .ThenInclude(oi => oi.Product)
+                .ToListAsync();
+
+            return orders.Select(MapToDto).ToList();
+        }
+
+        public async Task<List<OderDto>> GetAllAsync()
+        {
+            var orders = await _context.Orders
+                .Include(o => o.OrderItems)
+                    .ThenInclude(oi => oi.Product)
+                .ToListAsync();
+
+            return orders.Select(MapToDto).ToList();
+        }
+
+        public async Task<OderDto> CreateOrderAsync(CreateOrderDto dto)
+        {
+            if (dto == null)
+                throw new ArgumentNullException(nameof(dto));
+
+            if (dto.Items == null || dto.Items.Count == 0)
+                throw new ArgumentException("Order must contain at least one item", nameof(dto));
+
+            // Use a transaction with Serializable isolation

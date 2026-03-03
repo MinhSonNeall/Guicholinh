@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using Core.DTOs.Order;
+using Core.Entities;
+
+namespace Core.Interfaces.IServices
+{
+    public interface IOderService
+    {
+        Task<Order> GetByIdAsync(int id);
+        Task<List<Order>> GetOrdersByUserIdAsync(int userId);
+        Task<List<Order>> GetAllAsync();
+        Task<Order> CreateOrderAsync(CreateOrderDto dto);
+        Task UpdateAsync(Order order);
+        Task DeleteAsync(int id);
+    }
+}

@@ -1,0 +1,62 @@
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.SignalR;
+using System.Security.Claims;
+using System.Threading.Tasks;
+
+namespace ShopAccBe.Hubs
+{
+    [Authorize]
+    public class ChatHub : Hub
+    {
+        // Join specific conversation group
+        public async Task JoinConversation(string conversationGroupName)
+        {
+            await Groups.AddToGroupAsync(Context.ConnectionId, conversationGroupName);
+        }
+
+        public async Task LeaveConversation(string conversationGroupName)
+        {
+            await Groups.RemoveFromGroupAsync(Context.ConnectionId, conversationGroupName);
+        }
+
+        // send message to a conversation group
+        public async Task SendMessageToConversation(string conversationGroupName, object message)
+        {
+            // You can add server-side validation, moderation, logging, persisting message to DB, etc.
+            await Clients.Group(conversationGroupName).SendAsync("ReceiveMessage", message);
+        }
+
+        // send direct message to user (by user id)
+        public async Task SendMessageToUser(int toUserId, object message)
+        {
+            var userId = Context.User?.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            if (userId == null) return;
+
+            // Assuming client uses user identifier as "user-{id}" groups
+            await Clients.User(toUserId.ToString()).SendAsync("ReceiveMessage", message);
+        }
+
+        public override async Task OnConnectedAsync()
+        {
+            // Optionally add connection to a group named after user id so we can target user with Clients.User
+            var userId = Context.User?.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            if (!string.IsNullOrEmpty(userId))
+            {
+                await Groups.AddToGroupAsync(Context.ConnectionId, $"user-{userId}");
+            }
+
+            await base.OnConnectedAsync();
+        }
+
+        public override async Task OnDisconnectedAsync(System.Exception? exception)
+        {
+            var userId = Context.User?.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+            if (!string.IsNullOrEmpty(userId))
+            {
+                await Groups.RemoveFromGroupAsync(Context.ConnectionId, $"user-{userId}");
+            }
+
+            await base.OnDisconnectedAsync(exception);
+        }
+    }
+}

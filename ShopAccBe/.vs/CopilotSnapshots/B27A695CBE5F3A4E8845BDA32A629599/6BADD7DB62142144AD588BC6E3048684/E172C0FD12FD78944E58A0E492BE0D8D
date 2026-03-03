@@ -1,0 +1,110 @@
+﻿using Core.DTOs.Order;
+using Core.Entities;
+using Core.Interfaces.IRepositories;
+using Core.Interfaces.IServices;
+using Microsoft.EntityFrameworkCore;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Infrastructure.Services
+{
+    public class OderService : IOderService
+    {
+        private readonly IOderRepository _orderRepository;
+        private readonly IOderItemService _orderItemService;
+        private readonly IProductRepository _productRepository;
+
+        public OderService(IOderRepository orderRepository, IOderItemService orderItemService, IProductRepository productRepository)
+        {
+            _orderRepository = orderRepository;
+            _orderItemService = orderItemService;
+            _productRepository = productRepository;
+        }
+
+        public async Task<Order> GetByIdAsync(int id)
+        {
+            return await _orderRepository.GetByIdAsync(id);
+        }
+
+        public async Task<List<Order>> GetOrdersByUserIdAsync(int userId)
+        {
+            return await _orderRepository.GetOrdersByUserIdAsync(userId);
+        }
+
+        public async Task<List<Order>> GetAllAsync()
+        {
+            return await _orderRepository.GetAllAsync();
+        }
+
+        public async Task<Order> CreateOrderAsync(CreateOrderDto dto)
+        {
+            if (dto == null)
+                throw new ArgumentNullException(nameof(dto));
+
+            if (dto.Items == null || dto.Items.Count == 0)
+                throw new ArgumentException("Order must contain at least one item", nameof(dto));
+
+            var order = new Order
+            {
+                UserId = dto.UserId,
+                OrderDate = DateTime.UtcNow,
+                CreatedAt = DateTime.UtcNow,
+                Status = Core.Enums.OrderStatus.Pending
+            };
+
+            decimal total = 0M;
+            var orderItems = new List<OrderItem>();
+
+            foreach (var item in dto.Items)
+            {
+                var product = await _productRepository.GetByIdAsync(item.ProductId);
+                if (product == null)
+                    throw new Exception($"Product with id {item.ProductId} not found");
+
+                if (product.StockQuantity < item.Quantity)
+                    throw new Exception($"Not enough stock for product {product.Name}");
+
+                // reduce stock
+                product.StockQuantity -= item.Quantity;
+                await _productRepository.UpdateAsync(product);
+
+                var orderItem = new OrderItem
+                {
+                    ProductId = item.ProductId,
+                    Quantity = item.Quantity,
+                    UnitPrice = product.Price
+                };
+
+                total += orderItem.UnitPrice * orderItem.Quantity;
+                orderItems.Add(orderItem);
+            }
+
+            order.TotalAmount = total;
+
+            await _orderRepository.AddAsync(order);
+
+            // attach orderId to items and save
+            foreach (var oi in orderItems)
+            {
+                oi.OrderId = order.Id;
+            }
+
+            await _orderItemService.AddRangeAsync(orderItems);
+
+            return order;
+        }
+
+        public async Task UpdateAsync(Order order)
+        {
+            await _orderRepository.UpdateAsync(order);
+        }
+
+        public async Task DeleteAsync(int id)
+        {
+            await _orderRepository.DeleteAsync(id);
+        }
+    }
+}

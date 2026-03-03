@@ -1,0 +1,105 @@
+E:/Shopaccproject/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.deps.json
+E:/Shopaccproject/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.runtimeconfig.json
+E:/Shopaccproject/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.dll
+E:/Shopaccproject/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.pdb
+E:/Shopaccproject/ShopAccBe/Infrastructure/bin/Debug/net8.0/Core.dll
+E:/Shopaccproject/ShopAccBe/Infrastructure/bin/Debug/net8.0/Core.pdb
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.AssemblyReference.cache
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.AssemblyInfoInputs.cache
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.AssemblyInfo.cs
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.CoreCompileInputs.cache
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastr.15EFFBFE.Up2Date
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.dll
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/refint/Infrastructure.dll
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.pdb
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.genruntimeconfig.cache
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/ref/Infrastructure.dll
+E:/Shopaccproject/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.sourcelink.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.deps.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.runtimeconfig.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.pdb
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Core.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Core.pdb
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.AssemblyReference.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.AssemblyInfoInputs.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.AssemblyInfo.cs
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.CoreCompileInputs.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.sourcelink.json
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.CopyComplete
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/refint/Infrastructure.dll
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.pdb
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.genruntimeconfig.cache
+/mnt/c/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/ref/Infrastructure.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.deps.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.runtimeconfig.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.pdb
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Core.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Core.pdb
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.AssemblyReference.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.AssemblyInfoInputs.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.AssemblyInfo.cs
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.CoreCompileInputs.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.sourcelink.json
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastr.15EFFBFE.Up2Date
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/refint/Infrastructure.dll
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.pdb
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.genruntimeconfig.cache
+C:/Users/pgb31/ProjectShopACC/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/ref/Infrastructure.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.deps.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.runtimeconfig.json
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.pdb
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Core.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Core.pdb
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.AssemblyReference.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.AssemblyInfoInputs.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.AssemblyInfo.cs
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.CoreCompileInputs.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastr.15EFFBFE.Up2Date
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/refint/Infrastructure.dll
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.pdb
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.genruntimeconfig.cache
+E:/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/ref/Infrastructure.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.deps.json
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.runtimeconfig.json
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Infrastructure.pdb
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Core.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/bin/Debug/net8.0/Core.pdb
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.AssemblyReference.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.AssemblyInfoInputs.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.AssemblyInfo.cs
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.CoreCompileInputs.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.csproj.CopyComplete
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/refint/Infrastructure.dll
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.pdb
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/Infrastructure.genruntimeconfig.cache
+/mnt/e/Gui cho thang linh/ShopAccForCODEX/back-end/ShopAccBe/Infrastructure/obj/Debug/net8.0/ref/Infrastructure.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\bin\Debug\net8.0\Infrastructure.deps.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\bin\Debug\net8.0\Infrastructure.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\bin\Debug\net8.0\Infrastructure.pdb
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\bin\Debug\net8.0\Core.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\bin\Debug\net8.0\Core.pdb
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.AssemblyReference.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfoInputs.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\Infrastructure.AssemblyInfo.cs
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\Infrastructure.csproj.CoreCompileInputs.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\Infrastr.15EFFBFE.Up2Date
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\Infrastructure.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\refint\Infrastructure.dll
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\Infrastructure.pdb
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+E:\Gui cho thang linh\ShopAccForCODEX\back-end\ShopAccBe\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll

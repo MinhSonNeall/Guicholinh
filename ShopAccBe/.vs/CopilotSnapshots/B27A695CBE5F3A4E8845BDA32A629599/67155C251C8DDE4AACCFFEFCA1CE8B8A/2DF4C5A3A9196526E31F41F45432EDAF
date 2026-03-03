@@ -1,0 +1,162 @@
+﻿using Core.Interfaces.IServices;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+
+namespace ShopAccBe.Controllers
+{
+
+    [ApiController]
+    [Route("api/[controller]")]
+    public class ProductController : Controller
+    {
+
+        private readonly IProductService _productService;
+
+        public ProductController(IProductService productService)
+        {
+            _productService = productService;
+        }
+
+        [HttpGet]
+        public async Task<IActionResult> GetAllActiveProducts()
+        {
+            var products = await _productService.GetAllActiveProductsAsync();
+            return Ok(products);
+        }
+
+      
+
+        [HttpGet("getproduct{id:int}")]
+        public async Task<IActionResult> GetProductById(int id)
+        {
+            var product = await _productService.GetProductByIdAsync(id);
+            return product == null ? NotFound() : Ok(product);
+        }
+
+        [HttpGet("getbysku/{sku}")]
+        public async Task<IActionResult> GetProductBySKU(string sku)
+        {
+            var product = await _productService.GetProductBySKUAsync(sku);
+            return product == null ? NotFound() : Ok(product);
+        }
+
+        [HttpGet("category/{categoryId:int}")]
+        public async Task<IActionResult> GetProductsByCategory(int categoryId)
+        {
+            var products = await _productService.GetProductsByCategoryAsync(categoryId);
+            return Ok(products);
+        }
+        [HttpGet("searchbyname")]
+        public async Task<IActionResult> GetProductsByName([FromQuery] string name)
+        {
+            var products = await _productService.GetProductsByNameAsync(name);
+            return Ok(products);
+        }
+
+        [HttpGet("price")]
+        public async Task<IActionResult> GetProductsByPriceRange([FromQuery] decimal minPrice, [FromQuery] decimal maxPrice)
+        {
+            var products = await _productService.GetProductsByPriceRangeAsync(minPrice, maxPrice);
+            return Ok(products);
+        }
+
+
+        [Authorize(Roles = "Admin")]
+        [HttpPost("add")]
+        public async Task<IActionResult> AddProduct([FromBody] Core.Entities.Product product)
+        {
+            await _productService.AddProductAsync(product);
+            return Ok(new { message = "Product added successfully." });
+
+
+        }
+
+        [Authorize(Roles = "Admin")]
+        [HttpPut("updateproduct")]
+        public async Task<IActionResult> UpdateProduct([FromBody] Core.Entities.Product product)
+        {
+            try
+            {
+                await _productService.UpdateProductAsync(product);
+                return Ok(new { message = "Product updated successfully." });
+            }
+            catch (KeyNotFoundException)
+            {
+                return NotFound(new { message = "Product not found." });
+            }
+
+        }
+
+        [Authorize(Roles = "Admin")]
+        [HttpGet("getallsoftdeleted")]
+        public async Task<IActionResult> GetAllSoftDeletedProducts()
+        {
+            var products = await _productService.GetAllSoftDeletedProductsAsync();
+            return Ok(products);
+        }
+
+        [Authorize(Roles = "Admin")]
+        [HttpGet("getalloutofstock")]
+        public async Task<IActionResult> GetAllOutOfStockProducts()
+        {
+            var products = await _productService.GetAllOutOfStockProductAsync();
+            return Ok(products);
+        }
+
+        [Authorize(Roles = "Admin")]
+        [HttpGet("getallproducts")]
+        public async Task<IActionResult> GetAllProducts()
+        {
+            var products = await _productService.GetAllProductsAsync();
+            return Ok(products);
+        }
+
+        [Authorize(Roles = "Admin")]
+        [HttpDelete("softdelete/{id:int}")]
+        public async Task<IActionResult> SoftDeleteProduct(int id)
+        {
+            try
+            {
+                await _productService.SoftDeleteProductAsync(id);
+                return Ok(new { message = "Product soft-deleted successfully." });
+            }
+            catch (KeyNotFoundException)
+            {
+                return NotFound(new { message = "Product not found." });
+            }
+
+
+        }
+
+        [Authorize(Roles = "Admin")]
+        [HttpPut("setoutofstock/{id:int}")]
+        public async Task<IActionResult> SetOutOfStockProduct(int id)
+        {
+            try
+            {
+                await _productService.SetOutOfStockProductAsync(id);
+                return Ok(new { message = "Product set to out of stock successfully." });
+            }
+            catch (KeyNotFoundException)
+            {
+                return NotFound(new { message = "Product not found." });
+            }
+
+        }
+
+        [Authorize(Roles = "Admin")]
+        [HttpPut("reactive/{id:int}")]
+        public async Task<IActionResult> ReActiveProduct(int id)
+        {
+            try
+            {
+                await _productService.ReActiveProductAsync(id);
+                return Ok(new { message = "Product re-activated successfully." });
+            }
+            catch (KeyNotFoundException)
+            {
+                return NotFound(new { message = "Product not found." });
+            }
+        }
+    }
+    }

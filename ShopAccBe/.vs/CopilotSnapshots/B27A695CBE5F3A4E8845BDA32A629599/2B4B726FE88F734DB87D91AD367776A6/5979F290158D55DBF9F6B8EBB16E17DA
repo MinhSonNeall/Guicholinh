@@ -1,0 +1,42 @@
+﻿using Core;
+using Core.Interfaces.IRepositories;
+using Core.Interfaces.IServices;
+using Infrastructure;
+using Infrastructure.Repositories;
+using Infrastructure.Services;
+using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.IdentityModel.Tokens;
+using Microsoft.OpenApi.Models;
+using System.Text;
+
+namespace ShopAccBe
+{
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            var builder = WebApplication.CreateBuilder(args);
+
+            builder.Services.AddCors(options =>
+            {
+                options.AddPolicy("AllowAll", policy =>
+                {
+                    policy.AllowAnyOrigin()
+                          .AllowAnyMethod()
+                          .AllowAnyHeader();
+                });
+            });
+
+
+            // Add services to the container. 
+
+
+            builder.Services.AddDbContext<ShopAccContext>(options =>
+            options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"),
+                sqlOptions => sqlOptions.EnableRetryOnFailure()
+                    .MigrationsAssembly("Infrastructure")));
+
+            builder.Services.Configure<JWTSettings>(builder.Configuration.GetSection("JwtSettings"));
+
+            var jwt = builder.Configuration.GetSection("JwtSettings
